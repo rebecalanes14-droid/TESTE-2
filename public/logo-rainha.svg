@@ -1,0 +1,10 @@
+
+<svg width="180" height="48" viewBox="0 0 600 160" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="160" fill="#0b0b0b" rx="16"/>
+  <g fill="#f5cc4b" font-family="Arial Black" font-size="44">
+    <text x="24" y="95">RAINHA DO AÇO</text>
+  </g>
+  <g fill="#f5cc4b">
+    <path d="M550 25l12 18 18-10-10 20 20 8-22 3 6 22-17-14-16 16 4-21-21-3 20-8-10-20 18 10z"/>
+  </g>
+</svg>
